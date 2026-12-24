@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>screenshot-1</title><link rel="stylesheet" href="common.css"></head>
+<body>
+<div class="shot">
+  <div class="headline">
+    <img src="../../icons/icon.png" alt="">
+    <div>
+      <h1>右クリックで、ロックされた項目を解錠</h1>
+      <p>グレーアウトしたボタンも、書き換えられない入力欄も、メニューからワンクリックで操作可能に。</p>
+    </div>
+  </div>
+  <div class="window">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><div class="url">https://example.com/settings</div></div>
+    <div class="page">
+      <h2>アカウント設定</h2>
+      <div class="field"><label>表示名<span class="lock">🔒</span></label><input value="山田 太郎" disabled></div>
+      <div class="field"><label>メールアドレス<span class="lock">🔒</span></label><input value="" readonly></div>
+      <div class="field"><label>部署<span class="lock">🔒</span></label><select disabled><option>営業部</option></select></div>
+      <div class="field"><label>電話番号<span class="lock">🔒</span></label><input value="03-1234-5678" readonly></div>
+      <div class="actions"><button class="btn" disabled>保存する</button><button class="btn ghost" disabled>キャンセル</button></div>
+    </div>
+    <div class="cursor" style="left:300px; top:236px;"></div>
+    <div class="ctx" style="left:316px; top:252px; width:240px;">
+      <div>戻る</div><div>進む</div><div>再読み込み</div>
+      <hr>
+      <div>名前を付けて保存...</div><div>印刷...</div>
+      <hr>
+      <div class="hl parent"><img src="../../icons/icon16.png" alt="">解錠ひろ<span class="arrow">▶</span>
+        <div class="ctx sub">
+          <div class="hl">🔓 すべて解錠する（disabled・readonly）</div>
+          <hr>
+          <div>🔓 disabled属性を解錠する</div>
+          <div>🔓 readonly属性を解錠する</div>
+        </div>
+      </div>
+      <hr>
+      <div>検証</div>
+    </div>
+  </div>
+</div>
+</body></html>

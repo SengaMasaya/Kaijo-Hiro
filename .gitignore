@@ -1,0 +1,5 @@
+dist/
+
+# Chrome ウェブストアの掲載作業用の資料（手元だけで管理し、リポジトリには入れない）
+store/listing.md
+store/privacy-practices.md
