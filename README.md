@@ -72,7 +72,7 @@ https://chromewebstore.google.com/detail/pjdfgbbejnjmmlfjieffjcdjcoigeokp
 
 ## プライバシーポリシー
 
-https://privacy.love-live.jp/ で公開しています。全拡張機能で共通のポリシーで、このリポジトリとは別の、プライバシーポリシー用のリポジトリで管理しています。
+https://sengamasaya.github.io/Privacy-Policy/ で公開しています。全拡張機能で共通のポリシーで、このリポジトリとは別の、プライバシーポリシー用のリポジトリで管理しています。
 
 画像を作り直す場合は `store/assets/*.html` を編集し、`scripts/render-store-images.ps1` を実行してください。
 
